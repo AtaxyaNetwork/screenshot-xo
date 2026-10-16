@@ -1,0 +1,11 @@
+{
+  "name": "playwright-xo",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "screenshot": "node --env-file-if-exists=.env screenshot.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.64.1"
+  }
+}
