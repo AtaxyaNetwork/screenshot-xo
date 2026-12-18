@@ -39,5 +39,10 @@ npm run screenshot -- /#/backups /#/tasks
 | `XO_URL`      | XO address, e.g. `https://xo.lan`   |
 | `XO_USER`     | Username                            |
 | `XO_PASSWORD` | Password                            |
+| `XO_POOL_ID`  | UUID of the pool to capture         |
+| `XO_HOST_ID`  | UUID of the host to capture         |
+| `XO_VM_ID`    | UUID of the VM to capture           |
+
+If `XO_POOL_ID`, `XO_HOST_ID` or `XO_VM_ID` is not set, that object's pages are skipped.
 
 Set them in `.env` (not committed) or in your environment.

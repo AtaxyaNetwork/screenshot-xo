@@ -6,6 +6,8 @@
     "screenshot": "node --env-file-if-exists=.env screenshot.js"
   },
   "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@types/node": "^26.6.12",
     "playwright": "^1.64.1"
   }
 }

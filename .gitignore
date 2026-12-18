@@ -1,2 +1,15 @@
 node_modules/
+
+# Credentials and UUIDs (see .env.example)
 .env
+
+# Generated screenshots
+/screenshots/
+/screenshots-*/
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
